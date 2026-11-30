@@ -64,15 +64,26 @@ at a 3-month lag) but almost invisible in total churn (0.12).
 
 *\*Share of the average monthly members of the 100 segmented carriers.*
 
-- **Unemployment is a ~3-month leading indicator of involuntary churn.** In the Payment-sensitive segment,
-  each extra point of unemployment raises involuntary churn by ~32% three months later, about four times
-  the effect seen in the other segments (descriptive estimate; Granger p < 0.0001).
-- **Inflation drives the size of the repricing spike**, mainly in the Price-sensitive segment
-  (exploratory: six repricing years).
+- **Unemployment is a ~3-month leading indicator of involuntary churn.** In the Payment-sensitive segment, each additional percentage point of unemployment is associated with an estimated 32% relative increase in involuntary churn three months later, about four times the estimated effect in the other segments (descriptive estimate; Granger p < 0.0001).
+- **Higher inflation is associated with larger repricing-related churn spikes**, mainly in the Price-sensitive segment (exploratory analysis based on six repricing years).
 - **Segments reflect behaviour, not carrier size**: no evidence that size differs across segments
   (Kruskal–Wallis, p ≈ 0.96).
 
 Recommendations for each segment are in section 8 of the notebook.
+
+
+## Visual Highlights
+
+### Carrier Behavioral Segments
+
+![Segment Profiles](reports/figures/segment_centroids.png)
+
+### Churn Evolution by Segment
+
+![Churn by Segment](reports/figures/churn_by_segment.png)
+
+[View the complete analysis report (PDF)](reports/report.pdf)
+
 
 ## Techniques used
 
